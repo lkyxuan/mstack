@@ -100,6 +100,7 @@ The default answer is `/miracle-mode`, which runs most of the others when its st
 | Turn their own working habits into a personal mode skill | [`/automate-me`](../automate-me/INSTRUCTIONS.md) |
 | Turn what a finished task taught into skill edits | [`/reflect`](../reflect/INSTRUCTIONS.md) |
 | Stop agents from repeating the same mistakes in this repo | [`/correct`](../correct/INSTRUCTIONS.md) |
+| Audit agent-facing prose, replace enforceable rules with code and checks, and prune the rest by blinded ablation | [`/no-prose`](../no-prose/INSTRUCTIONS.md) |
 | Build a page whose buttons wake a Grok Bot over a webhook | [`/make-bot-ui`](../make-bot-ui/INSTRUCTIONS.md) |
 | Find their way around mstack | `/miracle-help` |
 
@@ -112,6 +113,7 @@ Close calls:
 - `/interrogate` reviews the diff. `/blast-radius` looks for breakage outside the diff and proves the one fact that makes the change safe.
 - `/recall` rebuilds context across recent chats. `/ketchup` covers only this chat since the user's last message. Resuming one specific chat or branch is the Session pickup playbook.
 - `/figure-it-out` designs one rigorous run. The Autonomous run playbook drives one task to a finish condition.
+- `/correct` starts from recurring agent mistakes and encodes fixes. `/no-prose` audits existing docs, rules, and skills top-down and deletes prose that fails blinded ablation.
 
 Not in mstack:
 
