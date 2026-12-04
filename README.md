@@ -23,7 +23,7 @@ mstack is opt-in. It loads only when you type `/mstack`, never on its own, the s
 
 - `SKILL.md` is the one installed skill. It routes to the bundled skills.
 - `skills/miracle-mode/` is the main mode: playbooks, principles index, and the rules every run follows.
-- `skills/` holds the other 58 skills. Each keeps its instructions in `INSTRUCTIONS.md`, because claude.ai allows one `SKILL.md` per skill.
+- `skills/` holds the other 59 skills. Each keeps its instructions in `INSTRUCTIONS.md`, because claude.ai allows one `SKILL.md` per skill.
 - `agents/` holds the subagent roles, `miracle-agent` and `comment-sicko`.
 - `docs/harness/claude-ai.md` and `docs/harness/claude-code.md` map the Cursor names in the skills to claude.ai and to Claude Code, and set every role to Opus.
 - `docs/upstream-README.md` is the upstream pstack README, kept for reference.

@@ -6,7 +6,7 @@ license: MIT
 
 # mstack
 
-mstack is Miracle's stack by 0xmiracle, built on [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (poteto). MIT licensed, see `LICENSE`. Its 59 skills are bundled in this folder. Only this file is installed as a claude.ai skill. The rest are read from disk when a step needs them.
+mstack is Miracle's stack by 0xmiracle, built on [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (poteto). MIT licensed, see `LICENSE`. Its 60 skills are bundled in this folder. Only this file is installed as a claude.ai skill. The rest are read from disk when a step needs them.
 
 mstack is opt-in, like pstack's poteto-mode. It is rigorous and built for large work: features that cross modules, migrations, hard bugs, long unattended runs. On a small task it spends many tokens and runs slowly. The user decides when to use it by typing `/mstack`.
 
@@ -46,6 +46,7 @@ Every bundled skill links to its neighbours with relative paths such as `../why/
 - `miracle-help`: Guides users through mstack setup, /miracle-mode, and picking the skill, playbook, or principle for a task. Type /miracle-help with a question.
 - `miracle-mode`: Miracle's agent style (mstack, forked from poteto's pstack) for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and…
 - `no-comments`: Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints.
+- `no-prose`: Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation…
 - `principle-attack-the-premise`: Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another…
 - `principle-boundary-discipline`: Apply when wiring validation, error handling, or framework adapters. Concentrate guards at system boundaries (CLI, config, network, external APIs)…
 - `principle-build-the-lever`: Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks. Build the tool that does it or proves it (codemod, script…
